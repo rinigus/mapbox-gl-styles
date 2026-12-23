@@ -25,12 +25,14 @@
     "type": "fill",
     "source": "%source%",
     "source-layer": "building",
+    "maxzoom": 15,
     "paint": {
       "fill-color": "%building%",
       "fill-opacity": {
         "stops": [
           [14, 0],
-          [14.5, 1]
+          [14.5, 1],
+          [15, 0]
         ]
       },
       "fill-antialias": true
